@@ -1,0 +1,163 @@
+[
+  {
+    "id": 1,
+    "name": "Islamic Books",
+    "slug": "islamic-books",
+    "icon": "fa-book-quran",
+    "description": "Authentic Qurans, Tafsir, Hadith, Seerat, and Islamic educational literature.",
+    "image": "https://images.unsplash.com/photo-1609599006353-e629aaabfeae?q=80&w=600&auto=format&fit=crop",
+    "subcategories": [
+      { "name": "Quran Sharif", "slug": "quran-sharif" },
+      { "name": "Quran with Bangla/English Translation", "slug": "quran-translation" },
+      { "name": "Tafsir", "slug": "tafsir" },
+      { "name": "Hadith Books", "slug": "hadith-books" },
+      { "name": "Seerat-un-Nabi", "slug": "seerat-un-nabi" },
+      { "name": "Dua & Amal Books", "slug": "dua-amal-books" },
+      { "name": "Islamic Books for Children", "slug": "children-islamic-books" },
+      { "name": "Islamic History Books", "slug": "islamic-history" }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Prayer & Worship",
+    "slug": "prayer-worship",
+    "icon": "fa-kaaba",
+    "description": "Premium prayer mats, tasbihs, Qibla compasses, and worship essentials.",
+    "image": "https://images.unsplash.com/photo-1564769625905-50e93615e769?q=80&w=600&auto=format&fit=crop",
+    "subcategories": [
+      { "name": "Prayer Mat", "slug": "prayer-mat" },
+      { "name": "Tasbih", "slug": "tasbih" },
+      { "name": "Digital Tasbih Counter", "slug": "digital-tasbih-counter" },
+      { "name": "Qibla Compass", "slug": "qibla-compass" },
+      { "name": "Namaz Learning Books", "slug": "namaz-learning-books" },
+      { "name": "Prayer Mat for Kids", "slug": "prayer-mat-kids" },
+      { "name": "Quran Stand / Rehal", "slug": "quran-stand-rehal" },
+      { "name": "Azan Clock", "slug": "azan-clock" }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Islamic Clothing",
+    "slug": "islamic-clothing",
+    "icon": "fa-shirt",
+    "description": "Modest apparel for Men, Women & Kids: Panjabi, Jubba, Abaya, Hijab & Tupi.",
+    "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=600&auto=format&fit=crop",
+    "subcategories": [
+      { "name": "Panjabi", "slug": "panjabi" },
+      { "name": "Jubba", "slug": "jubba" },
+      { "name": "Thobe", "slug": "thobe" },
+      { "name": "Tupi", "slug": "tupi" },
+      { "name": "Hijab", "slug": "hijab" },
+      { "name": "Khimar", "slug": "khimar" },
+      { "name": "Abaya", "slug": "abaya" },
+      { "name": "Prayer Dress", "slug": "prayer-dress" },
+      { "name": "Islamic Kids Clothing", "slug": "kids-clothing" }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Ramadan & Hajj/Umrah",
+    "slug": "ramadan-hajj-umrah",
+    "icon": "fa-moon",
+    "description": "Essential items for holy month Ramadan & sacred Pilgrimage Hajj and Umrah.",
+    "image": "https://images.unsplash.com/photo-1519817650390-64a93db51149?q=80&w=600&auto=format&fit=crop",
+    "subcategories": [
+      { "name": "Ramadan Planner", "slug": "ramadan-planner" },
+      { "name": "Iftar/Dua Book", "slug": "iftar-dua-book" },
+      { "name": "Ramadan Gift Box", "slug": "ramadan-gift-box" },
+      { "name": "Hajj/Umrah Guide", "slug": "hajj-umrah-guide" },
+      { "name": "Ihram", "slug": "ihram" },
+      { "name": "Hajj/Umrah Belt", "slug": "hajj-umrah-belt" },
+      { "name": "Travel Prayer Mat", "slug": "travel-prayer-mat" },
+      { "name": "Zamzam Bottle", "slug": "zamzam-bottle" }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Islamic Gifts",
+    "slug": "islamic-gifts",
+    "icon": "fa-gift",
+    "description": "Curated spiritual gift sets for Eid, Nikah, Ramadan, and loved ones.",
+    "image": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=600&auto=format&fit=crop",
+    "subcategories": [
+      { "name": "Islamic Gift Box", "slug": "islamic-gift-box" },
+      { "name": "Quran Gift Set", "slug": "quran-gift-set" },
+      { "name": "Tasbih Gift Set", "slug": "tasbih-gift-set" },
+      { "name": "Ramadan Gift", "slug": "ramadan-gift" },
+      { "name": "Eid Gift", "slug": "eid-gift" },
+      { "name": "Newborn Islamic Gift", "slug": "newborn-islamic-gift" },
+      { "name": "Wedding/Nikah Gift", "slug": "wedding-nikah-gift" },
+      { "name": "Personalized Islamic Gifts", "slug": "personalized-islamic-gifts" }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Islamic Home & Decoration",
+    "slug": "home-decoration",
+    "icon": "fa-house-user",
+    "description": "Arabic calligraphy wall art, Quran verse frames, and elegant table accents.",
+    "image": "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?q=80&w=600&auto=format&fit=crop",
+    "subcategories": [
+      { "name": "Islamic Wall Art", "slug": "islamic-wall-art" },
+      { "name": "Arabic Calligraphy", "slug": "arabic-calligraphy" },
+      { "name": "Quran Verse Wall Decor", "slug": "quran-verse-decor" },
+      { "name": "Islamic Frames", "slug": "islamic-frames" },
+      { "name": "Wooden Calligraphy", "slug": "wooden-calligraphy" },
+      { "name": "Islamic Table Decor", "slug": "islamic-table-decor" },
+      { "name": "Quran/Rehal Stand", "slug": "quran-rehal-stand" }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Kids Islamic Products",
+    "slug": "kids-islamic-products",
+    "icon": "fa-child",
+    "description": "Fun, educational books, dua cards, alphabet kits, and kids prayer mats.",
+    "image": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=600&auto=format&fit=crop",
+    "subcategories": [
+      { "name": "Kids Quran", "slug": "kids-quran" },
+      { "name": "Islamic Story Books", "slug": "islamic-story-books" },
+      { "name": "Dua Cards", "slug": "dua-cards" },
+      { "name": "Islamic Learning Cards", "slug": "islamic-learning-cards" },
+      { "name": "Prayer Learning Kit", "slug": "prayer-learning-kit" },
+      { "name": "Arabic Alphabet Cards", "slug": "arabic-alphabet-cards" },
+      { "name": "Kids Prayer Mat", "slug": "kids-prayer-mat" },
+      { "name": "Ramadan Activity Book", "slug": "ramadan-activity-book" }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Halal Lifestyle",
+    "slug": "halal-lifestyle",
+    "icon": "fa-leaf",
+    "description": "Sunnah products: Miswak, organic Attar, pure Honey, dates, and black seed.",
+    "image": "https://images.unsplash.com/photo-1587049352847-4a222e784d38?q=80&w=600&auto=format&fit=crop",
+    "subcategories": [
+      { "name": "Miswak", "slug": "miswak" },
+      { "name": "Miswak Holder", "slug": "miswak-holder" },
+      { "name": "Attar", "slug": "attar" },
+      { "name": "Islamic Perfume", "slug": "islamic-perfume" },
+      { "name": "Black Seed Products", "slug": "black-seed-products" },
+      { "name": "Honey", "slug": "honey" },
+      { "name": "Dates", "slug": "dates" },
+      { "name": "Islamic Personal-care Items", "slug": "personal-care" }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Digital Products",
+    "slug": "digital-products",
+    "icon": "fa-file-pdf",
+    "description": "Instant downloads: eBooks, Ramadan planners, dua PDFs & HD wallpapers.",
+    "image": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=600&auto=format&fit=crop",
+    "subcategories": [
+      { "name": "Islamic eBooks", "slug": "islamic-ebooks" },
+      { "name": "Quran PDF", "slug": "quran-pdf" },
+      { "name": "Ramadan Planner PDF", "slug": "ramadan-planner-pdf" },
+      { "name": "Dua PDF", "slug": "dua-pdf" },
+      { "name": "Islamic Wallpapers", "slug": "islamic-wallpapers" },
+      { "name": "Arabic Calligraphy Designs", "slug": "calligraphy-designs" },
+      { "name": "Kids Islamic Worksheets", "slug": "kids-worksheets" }
+    ]
+  }
+]

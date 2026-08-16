@@ -1,0 +1,772 @@
+[
+  {
+    "id": 101,
+    "name": "Noble Quran Sharif (Color Coded Tajweed Edition)",
+    "slug": "noble-quran-sharif-tajweed",
+    "category": "Islamic Books",
+    "category_slug": "islamic-books",
+    "subcategory": "Quran Sharif",
+    "subcategory_slug": "quran-sharif",
+    "description": "The Holy Quran with color-coded Tajweed rules printed on high quality cream paper. Hardcover binding with gold foil embossing, clear Indo-Pak script font.",
+    "short_description": "Color-coded Tajweed rules, premium cream paper, durable gold embossed hardcover.",
+    "price": 1200,
+    "discount_price": 990,
+    "discount_percentage": 18,
+    "images": [
+      "https://images.unsplash.com/photo-1609599006353-e629aaabfeae?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=800&auto=format&fit=crop"
+    ],
+    "SKU": "BK-QRN-001",
+    "stock_status": "in_stock",
+    "stock_qty": 45,
+    "rating": 4.9,
+    "review_count": 28,
+    "tags": ["quran", "tajweed", "hardcover", "ramadan"],
+    "featured": true,
+    "bestseller": true,
+    "new_arrival": false,
+    "related_products": [102, 103, 207],
+    "variations": [
+      { "type": "Size", "options": ["Large (A4)", "Medium (A5)", "Pocket Size"] },
+      { "type": "Script", "options": ["Indo-Pak Script", "Madani Script"] }
+    ],
+    "specifications": {
+      "Publisher": "Al-Quran Academy",
+      "Language": "Arabic",
+      "Binding": "Hardcover",
+      "Pages": "611",
+      "Paper Type": "100gsm Cream Art Paper"
+    }
+  },
+  {
+    "id": 102,
+    "name": "Al-Quran with Bangla Translation & Word-by-Word Meaning",
+    "slug": "quran-bangla-translation-word-by-word",
+    "category": "Islamic Books",
+    "category_slug": "islamic-books",
+    "subcategory": "Quran with Bangla/English Translation",
+    "subcategory_slug": "quran-translation",
+    "description": "Complete 30 Para Al-Quran with clear Bangla translation, word-by-word vocabulary breakdown, and concise verse commentary.",
+    "short_description": "Word-by-word Bangla translation with verse commentary and authentic context.",
+    "price": 1850,
+    "discount_price": 1550,
+    "discount_percentage": 16,
+    "images": [
+      "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=800&auto=format&fit=crop"
+    ],
+    "SKU": "BK-QRN-002",
+    "stock_status": "in_stock",
+    "stock_qty": 30,
+    "rating": 5.0,
+    "review_count": 42,
+    "tags": ["quran", "bangla translation", "word-by-word"],
+    "featured": true,
+    "bestseller": true,
+    "new_arrival": false,
+    "related_products": [101, 103, 106],
+    "variations": [
+      { "type": "Volume", "options": ["Single Volume Complete", "3-Volume Deluxe Set"] }
+    ],
+    "specifications": {
+      "Publisher": "Islamic Foundation Bangladesh",
+      "Language": "Arabic & Bangla",
+      "Binding": "Rexine Hardcover",
+      "Pages": "1250",
+      "Paper Type": "80gsm Offset Paper"
+    }
+  },
+  {
+    "id": 103,
+    "name": "Tafsir Ibn Kathir (Complete 10-Volume Deluxe Edition)",
+    "slug": "tafsir-ibn-kathir-10-volumes",
+    "category": "Islamic Books",
+    "category_slug": "islamic-books",
+    "subcategory": "Tafsir",
+    "subcategory_slug": "tafsir",
+    "description": "The most widely accepted and authentic Quranic commentary by Hafiz Ibn Kathir. Translated into easy Bangla with comprehensive index.",
+    "short_description": "Complete 10 volumes authentic Tafsir with hardbound gold embossing.",
+    "price": 6500,
+    "discount_price": 5200,
+    "discount_percentage": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1532012197267-da84d127e765?q=80&w=800&auto=format&fit=crop"
+    ],
+    "SKU": "BK-TFS-003",
+    "stock_status": "in_stock",
+    "stock_qty": 12,
+    "rating": 4.9,
+    "review_count": 19,
+    "tags": ["tafsir", "ibn kathir", "hadith", "books"],
+    "featured": true,
+    "bestseller": false,
+    "new_arrival": false,
+    "related_products": [101, 104],
+    "variations": [
+      { "type": "Binding", "options": ["Hardcover Box Set"] }
+    ],
+    "specifications": {
+      "Publisher": "Darussalam Publications",
+      "Language": "Bangla",
+      "Volumes": "10 Volumes Complete",
+      "Binding": "Hardbound Boxed Set"
+    }
+  },
+  {
+    "id": 104,
+    "name": "Sahih al-Bukhari (Complete 10 Volumes Bangla Set)",
+    "slug": "sahih-al-bukhari-10-volumes",
+    "category": "Islamic Books",
+    "category_slug": "islamic-books",
+    "subcategory": "Hadith Books",
+    "subcategory_slug": "hadith-books",
+    "description": "Full authentic Hadith collection of Imam Al-Bukhari. Includes Arabic text alongside Bangla translation and narrator chain commentary.",
+    "short_description": "Authentic Hadith collection with Arabic text and detailed Bangla translation.",
+    "price": 5800,
+    "discount_price": 4900,
+    "discount_percentage": 15,
+    "images": [
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=800&auto=format&fit=crop"
+    ],
+    "SKU": "BK-HDT-004",
+    "stock_status": "in_stock",
+    "stock_qty": 15,
+    "rating": 5.0,
+    "review_count": 34,
+    "tags": ["bukhari", "hadith", "sunnah"],
+    "featured": false,
+    "bestseller": true,
+    "new_arrival": false,
+    "related_products": [103, 105],
+    "variations": [
+      { "type": "Format", "options": ["Complete 10 Volume Set"] }
+    ],
+    "specifications": {
+      "Publisher": "Modern Publishing House",
+      "Language": "Arabic & Bangla",
+      "Volumes": "10 Volumes"
+    }
+  },
+  {
+    "id": 105,
+    "name": "The Sealed Nectar (Ar-Raheeq Al-Makhtum - Biography of Prophet)",
+    "slug": "the-sealed-nectar-seerat-un-nabi",
+    "category": "Islamic Books",
+    "category_slug": "islamic-books",
+    "subcategory": "Seerat-un-Nabi",
+    "subcategory_slug": "seerat-un-nabi",
+    "description": "Award-winning biography of Prophet Muhammad (ﷺ) written by Safiur Rahman Mubarakpuri. Comprehensive narrative of Seerah.",
+    "short_description": "Award-winning biography of Prophet Muhammad (ﷺ).",
+    "price": 650,
+    "discount_price": 520,
+    "discount_percentage": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=800&auto=format&fit=crop"
+    ],
+    "SKU": "BK-SRT-005",
+    "stock_status": "in_stock",
+    "stock_qty": 50,
+    "rating": 4.9,
+    "review_count": 65,
+    "tags": ["seerah", "prophet", "history"],
+    "featured": false,
+    "bestseller": true,
+    "new_arrival": false,
+    "related_products": [104, 108],
+    "variations": [
+      { "type": "Cover", "options": ["Hardcover", "Paperback"] }
+    ],
+    "specifications": {
+      "Author": "Safiur Rahman Mubarakpuri",
+      "Pages": "540",
+      "Language": "Bangla"
+    }
+  },
+  {
+    "id": 106,
+    "name": "Hisnul Muslim (Fortress of the Muslim - Daily Dua & Azkar)",
+    "slug": "hisnul-muslim-daily-dua-azkar",
+    "category": "Islamic Books",
+    "category_slug": "islamic-books",
+    "subcategory": "Dua & Amal Books",
+    "subcategory_slug": "dua-amal-books",
+    "description": "Essential pocket guide of daily supplications from Quran and Authentic Sunnah. Clear Arabic text, pronunciation, and Bangla meaning.",
+    "short_description": "Essential daily du'a and azkar pocket book.",
+    "price": 180,
+    "discount_price": 150,
+    "discount_percentage": 17,
+    "images": [
+      "https://images.unsplash.com/photo-1609599006353-e629aaabfeae?q=80&w=800&auto=format&fit=crop"
+    ],
+    "SKU": "BK-DUA-006",
+    "stock_status": "in_stock",
+    "stock_qty": 120,
+    "rating": 5.0,
+    "review_count": 89,
+    "tags": ["hisnul muslim", "dua", "azkar", "pocket book"],
+    "featured": false,
+    "bestseller": true,
+    "new_arrival": false,
+    "related_products": [101, 107],
+    "variations": [],
+    "specifications": {
+      "Language": "Arabic, Transliteration & Bangla",
+      "Pages": "240",
+      "Size": "Pocket Size"
+    }
+  },
+  {
+    "id": 201,
+    "name": "Orthopedic Memory Foam Velvet Prayer Mat (Janamaz)",
+    "slug": "orthopedic-memory-foam-prayer-mat",
+    "category": "Prayer & Worship",
+    "category_slug": "prayer-worship",
+    "subcategory": "Prayer Mat",
+    "subcategory_slug": "prayer-mat",
+    "description": "Ultra-comfortable 2.5cm thick memory foam prayer mat with non-slip backing and soft velvet surface. Perfect for elders and joint relief.",
+    "short_description": "2.5cm memory foam velvet prayer mat with non-slip bottom.",
+    "price": 2450,
+    "discount_price": 1950,
+    "discount_percentage": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1564769625905-50e93615e769?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1519817650390-64a93db51149?q=80&w=800&auto=format&fit=crop"
+    ],
+    "SKU": "PW-MAT-201",
+    "stock_status": "in_stock",
+    "stock_qty": 25,
+    "rating": 4.9,
+    "review_count": 56,
+    "tags": ["prayer mat", "janamaz", "memory foam", "orthopedic"],
+    "featured": true,
+    "bestseller": true,
+    "new_arrival": true,
+    "related_products": [202, 207],
+    "variations": [
+      { "type": "Color", "options": ["Emerald Green", "Royal Navy", "Burgundy Red", "Golden Cream"] }
+    ],
+    "specifications": {
+      "Material": "Velvet & High-Density Memory Foam",
+      "Thickness": "25mm",
+      "Dimensions": "80cm x 120cm",
+      "Backing": "Anti-Slip Rubber Dot Grid"
+    }
+  },
+  {
+    "id": 202,
+    "name": "99-Bead Handcrafted Olive Wood Tasbih",
+    "slug": "99-bead-olive-wood-tasbih",
+    "category": "Prayer & Worship",
+    "category_slug": "prayer-worship",
+    "subcategory": "Tasbih",
+    "subcategory_slug": "tasbih",
+    "description": "Beautiful 99-bead rosary crafted from natural Jerusalem olive wood. Smooth polished finish with traditional tassel.",
+    "short_description": "Natural olive wood 99-bead hand-crafted Tasbih.",
+    "price": 550,
+    "discount_price": 450,
+    "discount_percentage": 18,
+    "images": [
+      "https://images.unsplash.com/photo-1564769625905-50e93615e769?q=80&w=800&auto=format&fit=crop"
+    ],
+    "SKU": "PW-TSB-202",
+    "stock_status": "in_stock",
+    "stock_qty": 60,
+    "rating": 4.8,
+    "review_count": 31,
+    "tags": ["tasbih", "dhikr", "olive wood"],
+    "featured": false,
+    "bestseller": true,
+    "new_arrival": false,
+    "related_products": [201, 203],
+    "variations": [
+      { "type": "Bead Count", "options": ["99 Beads", "33 Beads"] }
+    ],
+    "specifications": {
+      "Material": "Natural Olive Wood",
+      "Bead Size": "8mm",
+      "Length": "45cm"
+    }
+  },
+  {
+    "id": 203,
+    "name": "Digital LED Tally Tasbih Counter with Finger Ring",
+    "slug": "digital-led-tally-tasbih-counter",
+    "category": "Prayer & Worship",
+    "category_slug": "prayer-worship",
+    "subcategory": "Digital Tasbih Counter",
+    "subcategory_slug": "digital-tasbih-counter",
+    "description": "Ergonomic electronic finger counter with bright LED display and reset button. Auto sleep feature saves battery life.",
+    "short_description": "Smart finger ring digital tally counter with LED light.",
+    "price": 250,
+    "discount_price": 190,
+    "discount_percentage": 24,
+    "images": [
+      "https://images.unsplash.com/photo-1564769625905-50e93615e769?q=80&w=800&auto=format&fit=crop"
+    ],
+    "SKU": "PW-DTC-203",
+    "stock_status": "in_stock",
+    "stock_qty": 100,
+    "rating": 4.7,
+    "review_count": 78,
+    "tags": ["digital tasbih", "counter", "dhikr"],
+    "featured": false,
+    "bestseller": true,
+    "new_arrival": false,
+    "related_products": [202],
+    "variations": [
+      { "type": "Color", "options": ["Black Gold", "Emerald Green", "Silver White", "Rose Gold"] }
+    ],
+    "specifications": {
+      "Display": "5-Digit LED Display",
+      "Battery": "CR2032 Replaceable",
+      "Feature": "Night LED Backlight"
+    }
+  },
+  {
+    "id": 207,
+    "name": "Carved Solid Wood Folding Quran Rehal Stand",
+    "slug": "carved-wooden-quran-rehal-stand",
+    "category": "Prayer & Worship",
+    "category_slug": "prayer-worship",
+    "subcategory": "Quran Stand / Rehal",
+    "subcategory_slug": "quran-stand-rehal",
+    "description": "Exquisite hand-carved mahogany wood Quran stand with intricate Arabic geometric carving. Foldable design for easy storage.",
+    "short_description": "Hand-carved mahogany wooden foldable Quran stand.",
+    "price": 1600,
+    "discount_price": 1290,
+    "discount_percentage": 19,
+    "images": [
+      "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?q=80&w=800&auto=format&fit=crop"
+    ],
+    "SKU": "PW-RHL-207",
+    "stock_status": "in_stock",
+    "stock_qty": 20,
+    "rating": 4.9,
+    "review_count": 22,
+    "tags": ["rehal", "quran stand", "wooden decor"],
+    "featured": true,
+    "bestseller": false,
+    "new_arrival": true,
+    "related_products": [101, 201],
+    "variations": [
+      { "type": "Size", "options": ["12 Inch (Standard)", "15 Inch (Large)"] }
+    ],
+    "specifications": {
+      "Material": "Solid Mahogany Wood",
+      "Finish": "Natural Polish Wax",
+      "Folding": "Yes"
+    }
+  },
+  {
+    "id": 301,
+    "name": "Luxury Saudi Royal Collar Jubba (Thobe)",
+    "slug": "luxury-saudi-royal-collar-jubba",
+    "category": "Islamic Clothing",
+    "category_slug": "islamic-clothing",
+    "subcategory": "Jubba",
+    "subcategory_slug": "jubba",
+    "description": "Tailored Saudi collar Jubba crafted from premium wrinkle-resistant Egyptian cotton blend fabric. Features side pockets and hidden button placket.",
+    "short_description": "Premium Saudi collar Jubba with side pockets and hidden placket.",
+    "price": 3200,
+    "discount_price": 2650,
+    "discount_percentage": 17,
+    "images": [
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=800&auto=format&fit=crop"
+    ],
+    "SKU": "CL-JUB-301",
+    "stock_status": "in_stock",
+    "stock_qty": 35,
+    "rating": 4.8,
+    "review_count": 41,
+    "tags": ["jubba", "thobe", "saudi collar", "mens clothing"],
+    "featured": true,
+    "bestseller": true,
+    "new_arrival": true,
+    "related_products": [302, 304],
+    "variations": [
+      { "type": "Size", "options": ["M (54)", "L (56)", "XL (58)", "XXL (60)"] },
+      { "type": "Color", "options": ["White", "Midnight Navy", "Olive Green", "Charcoal Gray"] }
+    ],
+    "specifications": {
+      "Fabric": "80% Egyptian Cotton, 20% Micro-Polyester",
+      "Collar": "Stiff Stand Royal Collar",
+      "Sleeve": "Plain Cuff"
+    }
+  },
+  {
+    "id": 302,
+    "name": "Designer Jacquard Embroidery Cotton Panjabi",
+    "slug": "designer-jacquard-embroidery-panjabi",
+    "category": "Islamic Clothing",
+    "category_slug": "islamic-clothing",
+    "subcategory": "Panjabi",
+    "subcategory_slug": "panjabi",
+    "description": "Elegant Eid & Jumuah Panjabi featuring subtle chest embroidery, metallic snap buttons, and premium 100% combed cotton fabric.",
+    "short_description": "Premium combed cotton Panjabi with chest embroidery.",
+    "price": 2800,
+    "discount_price": 2250,
+    "discount_percentage": 19,
+    "images": [
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=800&auto=format&fit=crop"
+    ],
+    "SKU": "CL-PNJ-302",
+    "stock_status": "in_stock",
+    "stock_qty": 40,
+    "rating": 4.9,
+    "review_count": 37,
+    "tags": ["panjabi", "eid", "jumuah", "mens apparel"],
+    "featured": true,
+    "bestseller": true,
+    "new_arrival": true,
+    "related_products": [301, 304],
+    "variations": [
+      { "type": "Size", "options": ["40 (M)", "42 (L)", "44 (XL)", "46 (XXL)"] },
+      { "type": "Color", "options": ["Emerald Green", "Off-White Cream", "Royal Blue", "Maroon"] }
+    ],
+    "specifications": {
+      "Fabric": "100% Combed Jacquard Cotton",
+      "Cut": "Modern Slim Fit",
+      "Buttons": "Antique Brass Snap Buttons"
+    }
+  },
+  {
+    "id": 306,
+    "name": "Dubai Royal Nidha Pearl Embroidered Abaya",
+    "slug": "dubai-royal-nidha-pearl-embroidered-abaya",
+    "category": "Islamic Clothing",
+    "category_slug": "islamic-clothing",
+    "subcategory": "Abaya",
+    "subcategory_slug": "abaya",
+    "description": "Luxurious open-front Abaya tailored from imported Korean Nidha silk-feel fabric. Decorated with hand-stitched pearl beadwork on sleeves.",
+    "short_description": "Imported Nidha silk-feel Abaya with hand-stitched pearl details.",
+    "price": 4500,
+    "discount_price": 3800,
+    "discount_percentage": 15,
+    "images": [
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=800&auto=format&fit=crop"
+    ],
+    "SKU": "CL-ABY-306",
+    "stock_status": "in_stock",
+    "stock_qty": 18,
+    "rating": 5.0,
+    "review_count": 29,
+    "tags": ["abaya", "dubai abaya", "nidha fabric", "womens clothing"],
+    "featured": true,
+    "bestseller": false,
+    "new_arrival": true,
+    "related_products": [305, 307],
+    "variations": [
+      { "type": "Size", "options": ["52 (S)", "54 (M)", "56 (L)", "58 (XL)"] },
+      { "type": "Color", "options": ["Jet Black", "Deep Mocha", "Sage Green"] }
+    ],
+    "specifications": {
+      "Fabric": "Premium Korean Nidha",
+      "Includes": "Matching Hijab Scarf Included",
+      "Care": "Dry Clean Recommended"
+    }
+  },
+  {
+    "id": 401,
+    "name": "Ramadan Mubarak 1447 Daily Planner & Habit Tracker",
+    "slug": "ramadan-mubarak-daily-planner-habit-tracker",
+    "category": "Ramadan & Hajj/Umrah",
+    "category_slug": "ramadan-hajj-umrah",
+    "subcategory": "Ramadan Planner",
+    "subcategory_slug": "ramadan-planner",
+    "description": "Guided 30-day Ramadan notebook featuring daily Quran reading chart, prayer logs, Iftar menu planner, Dua list, and good deed challenges.",
+    "short_description": "30-day guided Ramadan spiritual planner & notebook.",
+    "price": 650,
+    "discount_price": 490,
+    "discount_percentage": 24,
+    "images": [
+      "https://images.unsplash.com/photo-1519817650390-64a93db51149?q=80&w=800&auto=format&fit=crop"
+    ],
+    "SKU": "RM-PLN-401",
+    "stock_status": "in_stock",
+    "stock_qty": 85,
+    "rating": 4.9,
+    "review_count": 64,
+    "tags": ["ramadan", "planner", "habit tracker", "journal"],
+    "featured": true,
+    "bestseller": true,
+    "new_arrival": true,
+    "related_products": [402, 501],
+    "variations": [
+      { "type": "Edition", "options": ["Hardcover Gold Foil", "Soft Spiral Bound"] }
+    ],
+    "specifications": {
+      "Pages": "120 Pages",
+      "Paper": "100gsm Smooth White",
+      "Language": "English & Bangla"
+    }
+  },
+  {
+    "id": 403,
+    "name": "Premium Pure Cotton Seamless Ihram Towel Set",
+    "slug": "premium-pure-cotton-seamless-ihram-set",
+    "category": "Ramadan & Hajj/Umrah",
+    "category_slug": "ramadan-hajj-umrah",
+    "subcategory": "Ihram",
+    "subcategory_slug": "ihram",
+    "description": "Set of 2 unstitched 100% absorbent cotton towels for Hajj and Umrah pilgrims. Non-transparent, highly breathable, and soft.",
+    "short_description": "100% pure absorbent cotton seamless 2-piece Ihram set.",
+    "price": 1800,
+    "discount_price": 1450,
+    "discount_percentage": 19,
+    "images": [
+      "https://images.unsplash.com/photo-1564769625905-50e93615e769?q=80&w=800&auto=format&fit=crop"
+    ],
+    "SKU": "RM-IHR-403",
+    "stock_status": "in_stock",
+    "stock_qty": 40,
+    "rating": 4.9,
+    "review_count": 33,
+    "tags": ["ihram", "hajj", "umrah", "pilgrimage"],
+    "featured": true,
+    "bestseller": true,
+    "new_arrival": false,
+    "related_products": [404, 405],
+    "variations": [],
+    "specifications": {
+      "Weight": "1200 grams set",
+      "Dimensions": "110cm x 220cm (Each Sheet)",
+      "Material": "100% Organic Combed Cotton"
+    }
+  },
+  {
+    "id": 501,
+    "name": "Royal Velvet Deluxe Islamic Gift Box Set",
+    "slug": "royal-velvet-deluxe-islamic-gift-box",
+    "category": "Islamic Gifts",
+    "category_slug": "islamic-gifts",
+    "subcategory": "Islamic Gift Box",
+    "subcategory_slug": "islamic-gift-box",
+    "description": "Luxury presentation box containing a Gold-bordered Quran Sharif, 99-bead crystal Tasbih, non-alcoholic Oud Perfume, and velvet Janamaz.",
+    "short_description": "Luxury velvet gift box with Quran, Tasbih, Oud & Janamaz.",
+    "price": 4200,
+    "discount_price": 3490,
+    "discount_percentage": 17,
+    "images": [
+      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=800&auto=format&fit=crop"
+    ],
+    "SKU": "GF-BOX-501",
+    "stock_status": "in_stock",
+    "stock_qty": 22,
+    "rating": 5.0,
+    "review_count": 48,
+    "tags": ["gift box", "wedding gift", "eid gift", "luxury hamper"],
+    "featured": true,
+    "bestseller": true,
+    "new_arrival": true,
+    "related_products": [101, 201, 802],
+    "variations": [
+      { "type": "Box Color", "options": ["Emerald Green & Gold", "Royal Blue & Gold", "Pearl White & Rose Gold"] }
+    ],
+    "specifications": {
+      "Contents": "Quran, Janamaz, Crystal Tasbih, 6ml Oud Attar",
+      "Box Material": "Rigid Velvet-Covered Wooden Box"
+    }
+  },
+  {
+    "id": 601,
+    "name": "Ayatul Kursi Arabic Calligraphy Metal Wall Art",
+    "slug": "ayatul-kursi-arabic-calligraphy-metal-wall-art",
+    "category": "Islamic Home & Decoration",
+    "category_slug": "home-decoration",
+    "subcategory": "Islamic Wall Art",
+    "subcategory_slug": "islamic-wall-art",
+    "description": "3D laser-cut steel wall art depicting Ayatul Kursi in modern Thuluth Arabic script. Powder-coated gold finish with shadow suspension effect.",
+    "short_description": "3D laser-cut gold metal wall art featuring Ayatul Kursi.",
+    "price": 3800,
+    "discount_price": 3100,
+    "discount_percentage": 18,
+    "images": [
+      "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?q=80&w=800&auto=format&fit=crop"
+    ],
+    "SKU": "DEC-WLL-601",
+    "stock_status": "in_stock",
+    "stock_qty": 14,
+    "rating": 4.9,
+    "review_count": 39,
+    "tags": ["wall art", "calligraphy", "metal decor", "ayatul kursi"],
+    "featured": true,
+    "bestseller": true,
+    "new_arrival": true,
+    "related_products": [602, 207],
+    "variations": [
+      { "type": "Size", "options": ["Medium (65cm x 50cm)", "Large (90cm x 70cm)"] },
+      { "type": "Finish", "options": ["Brushed Gold", "Matte Black", "Shiny Silver"] }
+    ],
+    "specifications": {
+      "Material": "2mm Premium Mild Steel",
+      "Mounting": "Hanging Hook attached on back"
+    }
+  },
+  {
+    "id": 701,
+    "name": "Interactive Talking Arabic & Dua Pad for Kids",
+    "slug": "interactive-talking-arabic-dua-pad-kids",
+    "category": "Kids Islamic Products",
+    "category_slug": "kids-islamic-products",
+    "subcategory": "Prayer Learning Kit",
+    "subcategory_slug": "prayer-learning-kit",
+    "description": "Electronic audio tablet device for kids to learn Quranic Surahs, Salah steps, daily Supplications, and Arabic Alphabets with touch buttons.",
+    "short_description": "Audio toy tablet for learning Surahs, Salah, and Arabic alphabets.",
+    "price": 1450,
+    "discount_price": 1180,
+    "discount_percentage": 18,
+    "images": [
+      "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=800&auto=format&fit=crop"
+    ],
+    "SKU": "KD-PAD-701",
+    "stock_status": "in_stock",
+    "stock_qty": 35,
+    "rating": 4.8,
+    "review_count": 52,
+    "tags": ["kids toy", "dua pad", "arabic learning", "namaz kit"],
+    "featured": true,
+    "bestseller": true,
+    "new_arrival": false,
+    "related_products": [107, 702],
+    "variations": [],
+    "specifications": {
+      "Battery": "3 x AA Batteries",
+      "Audio": "Clear Recitation & English Translation",
+      "Age Group": "3 - 9 Years"
+    }
+  },
+  {
+    "id": 801,
+    "name": "Premium Natural Sewak Miswak (Pack of 5 with Hygiene Case)",
+    "slug": "premium-natural-sewak-miswak-5-pack",
+    "category": "Halal Lifestyle",
+    "category_slug": "halal-lifestyle",
+    "subcategory": "Miswak",
+    "subcategory_slug": "miswak",
+    "description": "100% natural Salvadora Persica (Peelu) miswak sticks. Vacuum-sealed fresh with a portable hygiene travel holder.",
+    "short_description": "Fresh Peelu miswak sticks 5-pack with travel holder.",
+    "price": 350,
+    "discount_price": 280,
+    "discount_percentage": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1587049352847-4a222e784d38?q=80&w=800&auto=format&fit=crop"
+    ],
+    "SKU": "HL-MSW-801",
+    "stock_status": "in_stock",
+    "stock_qty": 150,
+    "rating": 4.9,
+    "review_count": 94,
+    "tags": ["miswak", "sewak", "sunnah care", "oral hygiene"],
+    "featured": false,
+    "bestseller": true,
+    "new_arrival": false,
+    "related_products": [802, 804],
+    "variations": [],
+    "specifications": {
+      "Origin": "Pakistan Peelu Wood",
+      "Quantity": "5 Sticks + 1 Travel Case"
+    }
+  },
+  {
+    "id": 802,
+    "name": "Pure Royal Cambodian Agarwood Attar (6ml Concentrated Fragrance)",
+    "slug": "pure-royal-cambodian-agarwood-attar-6ml",
+    "category": "Halal Lifestyle",
+    "category_slug": "halal-lifestyle",
+    "subcategory": "Attar",
+    "subcategory_slug": "attar",
+    "description": "100% alcohol-free concentrated perfume oil extracted from aged Cambodian Agarwood. Long-lasting rich woody scent presented in a crystal roll-on bottle.",
+    "short_description": "100% alcohol-free pure Cambodian Agarwood concentrated attar.",
+    "price": 1950,
+    "discount_price": 1590,
+    "discount_percentage": 18,
+    "images": [
+      "https://images.unsplash.com/photo-1587049352847-4a222e784d38?q=80&w=800&auto=format&fit=crop"
+    ],
+    "SKU": "HL-ATR-802",
+    "stock_status": "in_stock",
+    "stock_qty": 40,
+    "rating": 4.9,
+    "review_count": 61,
+    "tags": ["attar", "oud", "perfume", "alcohol-free"],
+    "featured": true,
+    "bestseller": true,
+    "new_arrival": true,
+    "related_products": [801, 803],
+    "variations": [
+      { "type": "Volume", "options": ["6ml Crystal Bottle", "12ml Deluxe Edition"] }
+    ],
+    "specifications": {
+      "Type": "Pure Concentrated Oil",
+      "Alcohol Content": "0% (Halal)",
+      "Longevity": "24+ Hours on Fabric"
+    }
+  },
+  {
+    "id": 804,
+    "name": "Pure Raw Sundarban Wild Flower Honey (500g Glass Jar)",
+    "slug": "pure-raw-sundarban-wild-flower-honey-500g",
+    "category": "Halal Lifestyle",
+    "category_slug": "halal-lifestyle",
+    "subcategory": "Honey",
+    "subcategory_slug": "honey",
+    "description": "Unprocessed, unpasteurized 100% natural wild honey harvested ethically from the Sundarban mangrove forest. Rich in enzymes and antioxidants.",
+    "short_description": "100% raw unpasteurized Sundarban wild flower honey.",
+    "price": 850,
+    "discount_price": 690,
+    "discount_percentage": 18,
+    "images": [
+      "https://images.unsplash.com/photo-1587049352847-4a222e784d38?q=80&w=800&auto=format&fit=crop"
+    ],
+    "SKU": "HL-HNY-804",
+    "stock_status": "in_stock",
+    "stock_qty": 65,
+    "rating": 4.9,
+    "review_count": 82,
+    "tags": ["honey", "sundarban", "raw honey", "sunnah food"],
+    "featured": true,
+    "bestseller": true,
+    "new_arrival": false,
+    "related_products": [803, 805],
+    "variations": [
+      { "type": "Weight", "options": ["500g Jar", "1kg Jar"] }
+    ],
+    "specifications": {
+      "Source": "Sundarban Mangrove Forest",
+      "Purity": "Lab Tested 100% Raw Honey"
+    }
+  },
+  {
+    "id": 901,
+    "name": "Complete High Resolution Quran Bangla PDF & eBook Bundle",
+    "slug": "complete-quran-bangla-pdf-ebook-bundle",
+    "category": "Digital Products",
+    "category_slug": "digital-products",
+    "subcategory": "Quran PDF",
+    "subcategory_slug": "quran-pdf",
+    "description": "Instant digital download package containing high-res PDF Quran with Bangla translation, mobile-optimized EPUB, and vector Arabic script files.",
+    "short_description": "Instant digital PDF & EPUB download bundle of Al-Quran.",
+    "price": 290,
+    "discount_price": 190,
+    "discount_percentage": 34,
+    "images": [
+      "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=800&auto=format&fit=crop"
+    ],
+    "SKU": "DG-QRN-901",
+    "stock_status": "in_stock",
+    "stock_qty": 999,
+    "rating": 4.9,
+    "review_count": 45,
+    "tags": ["digital", "pdf", "quran pdf", "ebook"],
+    "featured": false,
+    "bestseller": true,
+    "new_arrival": true,
+    "related_products": [902],
+    "variations": [],
+    "specifications": {
+      "Format": "PDF + EPUB",
+      "Delivery": "Instant Email Download Link",
+      "License": "Personal Unlimited Device Access"
+    }
+  }
+]

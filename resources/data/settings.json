@@ -1,0 +1,36 @@
+{
+  "site_name": "Ahosan Noor Mart Islamic E-Store",
+  "tagline": "Your Trusted Destination for Authentic Islamic Products & Sunnah Lifestyle",
+  "currency_symbol": "৳",
+  "currency_code": "BDT",
+  "announcement_text": "✨ Special Ramadan & Eid Offer: Free Nationwide Delivery on Orders Over ৳1,500! Use Code: EID15",
+  "phone": "+880 1742-757448",
+  "email": "mdhasanhabibh@gmail.com",
+  "address": "Sirajganj, Rajshahi, Bangladesh 🇧🇩",
+  "free_shipping_threshold": 1500,
+  "standard_shipping_fee": 80,
+  "express_shipping_fee": 150,
+  "coupons": [
+    {
+      "code": "EID15",
+      "discount_type": "percentage",
+      "discount_value": 15,
+      "min_order": 1000,
+      "description": "Get 15% discount on orders above ৳1,000"
+    },
+    {
+      "code": "RAMADAN100",
+      "discount_type": "fixed",
+      "discount_value": 100,
+      "min_order": 500,
+      "description": "Get ৳100 off on orders above ৳500"
+    },
+    {
+      "code": "FREESHIP",
+      "discount_type": "free_shipping",
+      "discount_value": 0,
+      "min_order": 0,
+      "description": "Free delivery on any order"
+    }
+  ]
+}

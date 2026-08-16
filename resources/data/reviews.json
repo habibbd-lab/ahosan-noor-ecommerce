@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "product_id": 101,
+    "user_name": "Ahosan Habib",
+    "avatar": "https://hasan1h2.github.io/portfolio/assets/images/MD%20Ahosan_Habib.jpeg?q=80&w=100&auto=format&fit=crop",
+    "rating": 5,
+    "date": "2026-08-10",
+    "title": "Ma Sha Allah! Outstanding print and translation clarity.",
+    "comment": "The Quran print quality is exceptional. The Tajweed color coding helps immensely with daily recitation. Delivery was prompt within 48 hours."
+  },
+  {
+    "id": 2,
+    "product_id": 102,
+    "user_name": "Ahosan Habib",
+    "avatar": "https://hasan1h2.github.io/portfolio/assets/images/MD%20Ahosan_Habib.jpeg?q=80&w=100&auto=format&fit=crop",
+    "rating": 5,
+    "date": "2026-08-05",
+    "title": "Must-have Tafsir set for every Muslim family",
+    "comment": "Tafsir Ibn Kathir complete 10-volume set arrived perfectly packaged. Hardcover binding is durable and text is crisp."
+  },
+  {
+    "id": 3,
+    "product_id": 201,
+    "user_name": "Ahosan Habib",
+    "avatar": "https://hasan1h2.github.io/portfolio/assets/images/MD%20Ahosan_Habib.jpeg?q=80&w=100&auto=format&fit=crop",
+    "rating": 5,
+    "date": "2026-08-01",
+    "title": "Ultra comfortable memory foam prayer mat",
+    "comment": "Very soft on knees and joints during Sujood. My parents love this velvet orthopedic mat."
+  },
+  {
+    "id": 4,
+    "product_id": 301,
+    "user_name": "Ahosan Habib",
+    "avatar": "https://hasan1h2.github.io/portfolio/assets/images/MD%20Ahosan_Habib.jpeg?q=80&w=100&auto=format&fit=crop",
+    "rating": 4,
+    "date": "2026-07-28",
+    "title": "Premium Saudi Jubba fabric and stitching",
+    "comment": "Fits perfectly according to the size chart. Breathable cotton blend ideal for Friday Jumuah prayer."
+  }
+]

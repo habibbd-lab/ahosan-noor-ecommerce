@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Al-Quran Academy", "slug": "al-quran-academy", "logo": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=150&auto=format&fit=crop" },
+  { "id": 2, "name": "Darussalam Publications", "slug": "darussalam", "logo": "https://images.unsplash.com/photo-1532012197267-da84d127e765?q=80&w=150&auto=format&fit=crop" },
+  { "id": 3, "name": "Islamic Foundation Bangladesh", "slug": "islamic-foundation", "logo": "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=150&auto=format&fit=crop" },
+  { "id": 4, "name": "Sunnah Wear Co.", "slug": "sunnah-wear", "logo": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=150&auto=format&fit=crop" },
+  { "id": 5, "name": "Deen Arts & Decor", "slug": "deen-arts", "logo": "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?q=80&w=150&auto=format&fit=crop" },
+  { "id": 6, "name": "Pure Sunnah Organics", "slug": "pure-sunnah-organics", "logo": "https://images.unsplash.com/photo-1587049352847-4a222e784d38?q=80&w=150&auto=format&fit=crop" }
+]
