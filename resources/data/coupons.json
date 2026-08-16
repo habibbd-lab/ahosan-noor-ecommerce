@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "code": "RAMADAN2026",
+    "discount_type": "Percentage",
+    "value": 15,
+    "min_spend": 2000,
+    "max_discount": 500,
+    "used_count": 142,
+    "usage_limit": 500,
+    "valid_until": "2026-09-30",
+    "status": "Active"
+  },
+  {
+    "id": 2,
+    "code": "BISMILLAH10",
+    "discount_type": "Percentage",
+    "value": 10,
+    "min_spend": 1000,
+    "max_discount": 300,
+    "used_count": 289,
+    "usage_limit": 1000,
+    "valid_until": "2026-12-31",
+    "status": "Active"
+  },
+  {
+    "id": 3,
+    "code": "EEDGIFT",
+    "discount_type": "Fixed Amount",
+    "value": 250,
+    "min_spend": 1500,
+    "max_discount": 250,
+    "used_count": 98,
+    "usage_limit": 200,
+    "valid_until": "2026-08-31",
+    "status": "Active"
+  },
+  {
+    "id": 4,
+    "code": "FREESHIP",
+    "discount_type": "Free Shipping",
+    "value": 60,
+    "min_spend": 3000,
+    "max_discount": 120,
+    "used_count": 64,
+    "usage_limit": 300,
+    "valid_until": "2026-10-15",
+    "status": "Active"
+  },
+  {
+    "id": 5,
+    "code": "WELCOME50",
+    "discount_type": "Fixed Amount",
+    "value": 50,
+    "min_spend": 500,
+    "max_discount": 50,
+    "used_count": 500,
+    "usage_limit": 500,
+    "valid_until": "2026-05-01",
+    "status": "Expired"
+  }
+]

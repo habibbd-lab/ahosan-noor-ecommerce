@@ -9,6 +9,7 @@ use App\Http\Controllers\CartController;
 use App\Http\Controllers\CheckoutController;
 use App\Http\Controllers\AccountController;
 use App\Http\Controllers\PageController;
+use App\Http\Controllers\AdminController;
 
 // Home Page
 Route::get('/', [HomeController::class, 'index'])->name('home');
@@ -49,3 +50,19 @@ Route::get('/privacy-policy', [PageController::class, 'privacy'])->name('privacy
 Route::get('/terms-and-conditions', [PageController::class, 'terms'])->name('terms');
 Route::get('/shipping-policy', [PageController::class, 'shipping'])->name('shipping');
 Route::get('/return-policy', [PageController::class, 'returnPolicy'])->name('return-policy');
+
+// Admin Dashboard Routes Group
+Route::prefix('admin')->name('admin.')->group(function () {
+    Route::get('/', [AdminController::class, 'dashboard'])->name('dashboard');
+    Route::get('/products', [AdminController::class, 'products'])->name('products');
+    Route::get('/categories', [AdminController::class, 'categories'])->name('categories');
+    Route::get('/orders', [AdminController::class, 'orders'])->name('orders');
+    Route::get('/customers', [AdminController::class, 'customers'])->name('customers');
+    Route::get('/coupons', [AdminController::class, 'coupons'])->name('coupons');
+    Route::get('/reviews', [AdminController::class, 'reviews'])->name('reviews');
+    Route::get('/banners', [AdminController::class, 'banners'])->name('banners');
+    Route::get('/reports', [AdminController::class, 'reports'])->name('reports');
+    Route::get('/settings', [AdminController::class, 'settings'])->name('settings');
+    Route::get('/store-management', [AdminController::class, 'storeManagement'])->name('store-management');
+});
+

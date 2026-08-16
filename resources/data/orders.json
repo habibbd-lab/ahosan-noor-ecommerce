@@ -1,0 +1,206 @@
+[
+  {
+    "id": 1001,
+    "order_number": "ORD-2026-1001",
+    "customer_name": "Tariqul Islam",
+    "customer_email": "tariqul.islam@gmail.com",
+    "customer_phone": "+880 1712-345678",
+    "shipping_address": "House 45, Road 12, Dhanmondi, Dhaka 1209",
+    "payment_method": "bKash",
+    "payment_status": "Paid",
+    "order_status": "Delivered",
+    "subtotal": 3450,
+    "discount": 345,
+    "shipping_fee": 60,
+    "total": 3165,
+    "created_at": "2026-08-15 14:25:00",
+    "items_count": 2,
+    "items": [
+      {
+        "id": 1,
+        "name": "Tajweed Quran Sharif (Leather Bound)",
+        "sku": "BK-QUR-001",
+        "price": 1850,
+        "quantity": 1,
+        "total": 1850,
+        "image": "https://images.unsplash.com/photo-1609599006353-e629aaabfeae?q=80&w=300&auto=format&fit=crop"
+      },
+      {
+        "id": 2,
+        "name": "Luxury Turkish Velvet Prayer Mat (Janamaz)",
+        "sku": "PM-TUR-002",
+        "price": 1600,
+        "quantity": 1,
+        "total": 1600,
+        "image": "https://images.unsplash.com/photo-1564769625905-50e93615e769?q=80&w=300&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
+    "id": 1002,
+    "order_number": "ORD-2026-1002",
+    "customer_name": "Ayesha Siddiqua",
+    "customer_email": "ayesha.sidd@yahoo.com",
+    "customer_phone": "+880 1819-876543",
+    "shipping_address": "Flat B-4, Sector 7, Uttara, Dhaka 1230",
+    "payment_method": "Cash on Delivery",
+    "payment_status": "Pending",
+    "order_status": "Processing",
+    "subtotal": 4200,
+    "discount": 0,
+    "shipping_fee": 60,
+    "total": 4260,
+    "created_at": "2026-08-16 09:15:00",
+    "items_count": 3,
+    "items": [
+      {
+        "id": 3,
+        "name": "Premium Madinah Royal White Jubba",
+        "sku": "CL-JUB-003",
+        "price": 2800,
+        "quantity": 1,
+        "total": 2800,
+        "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=300&auto=format&fit=crop"
+      },
+      {
+        "id": 4,
+        "name": "Organic Royal Cambodian Oudh Attar (12ml)",
+        "sku": "HL-ATT-004",
+        "price": 1400,
+        "quantity": 1,
+        "total": 1400,
+        "image": "https://images.unsplash.com/photo-1587049352847-4a222e784d38?q=80&w=300&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
+    "id": 1003,
+    "order_number": "ORD-2026-1003",
+    "customer_name": "Mahmud Hassan",
+    "customer_email": "mahmud.hassan@outlook.com",
+    "customer_phone": "+880 1911-223344",
+    "shipping_address": "GEC Circle, Nasirabad, Chittagong",
+    "payment_method": "Nagad",
+    "payment_status": "Paid",
+    "order_status": "Pending",
+    "subtotal": 2500,
+    "discount": 250,
+    "shipping_fee": 120,
+    "total": 2370,
+    "created_at": "2026-08-16 11:40:00",
+    "items_count": 1,
+    "items": [
+      {
+        "id": 5,
+        "name": "Carved Wooden Quran Stand (Rehal)",
+        "sku": "HM-REH-005",
+        "price": 2500,
+        "quantity": 1,
+        "total": 2500,
+        "image": "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?q=80&w=300&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
+    "id": 1004,
+    "order_number": "ORD-2026-1004",
+    "customer_name": "Fatima Nusrat",
+    "customer_email": "fatima.nusrat@gmail.com",
+    "customer_phone": "+880 1678-990011",
+    "shipping_address": "Zindabazar, Sylhet 3100",
+    "payment_method": "bKash",
+    "payment_status": "Paid",
+    "order_status": "Shipped",
+    "subtotal": 5600,
+    "discount": 500,
+    "shipping_fee": 120,
+    "total": 5220,
+    "created_at": "2026-08-14 16:50:00",
+    "items_count": 4,
+    "items": [
+      {
+        "id": 6,
+        "name": "Deluxe Ramadan & Eid Spiritual Gift Box",
+        "sku": "GF-BOX-006",
+        "price": 3500,
+        "quantity": 1,
+        "total": 3500,
+        "image": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=300&auto=format&fit=crop"
+      },
+      {
+        "id": 7,
+        "name": "Ajwa Dates from Madinah (1kg Premium)",
+        "sku": "HL-DAT-007",
+        "price": 2100,
+        "quantity": 1,
+        "total": 2100,
+        "image": "https://images.unsplash.com/photo-1587049352847-4a222e784d38?q=80&w=300&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
+    "id": 1005,
+    "order_number": "ORD-2026-1005",
+    "customer_name": "Rashid Khan",
+    "customer_email": "rkhan.bd@gmail.com",
+    "customer_phone": "+880 1755-443322",
+    "shipping_address": "Shaheb Bazar, Rajshahi",
+    "payment_method": "Cash on Delivery",
+    "payment_status": "Failed",
+    "order_status": "Cancelled",
+    "subtotal": 1200,
+    "discount": 0,
+    "shipping_fee": 120,
+    "total": 1320,
+    "created_at": "2026-08-13 18:10:00",
+    "items_count": 1,
+    "items": [
+      {
+        "id": 8,
+        "name": "Digital Tasbih Counter & Qibla Compass Set",
+        "sku": "PM-TAS-008",
+        "price": 1200,
+        "quantity": 1,
+        "total": 1200,
+        "image": "https://images.unsplash.com/photo-1564769625905-50e93615e769?q=80&w=300&auto=format&fit=crop"
+      }
+    ]
+  },
+  {
+    "id": 1006,
+    "order_number": "ORD-2026-1006",
+    "customer_name": "Zubair Ahmed",
+    "customer_email": "zubair.ahmed@gmail.com",
+    "customer_phone": "+880 1822-114477",
+    "shipping_address": "Chawkbazar, Old Dhaka 1211",
+    "payment_method": "bKash",
+    "payment_status": "Paid",
+    "order_status": "Delivered",
+    "subtotal": 6800,
+    "discount": 680,
+    "shipping_fee": 60,
+    "total": 6180,
+    "created_at": "2026-08-12 10:30:00",
+    "items_count": 3,
+    "items": [
+      {
+        "id": 1,
+        "name": "Tajweed Quran Sharif (Leather Bound)",
+        "sku": "BK-QUR-001",
+        "price": 1850,
+        "quantity": 2,
+        "total": 3700,
+        "image": "https://images.unsplash.com/photo-1609599006353-e629aaabfeae?q=80&w=300&auto=format&fit=crop"
+      },
+      {
+        "id": 3,
+        "name": "Premium Madinah Royal White Jubba",
+        "sku": "CL-JUB-003",
+        "price": 2800,
+        "quantity": 1,
+        "total": 2800,
+        "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=300&auto=format&fit=crop"
+      }
+    ]
+  }
+]

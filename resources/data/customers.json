@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Tariqul Islam",
+    "email": "tariqul.islam@gmail.com",
+    "phone": "+880 1712-345678",
+    "city": "Dhaka",
+    "total_orders": 8,
+    "total_spent": 24500,
+    "status": "Active",
+    "badge": "VIP Customer",
+    "created_at": "2025-11-10"
+  },
+  {
+    "id": 2,
+    "name": "Ayesha Siddiqua",
+    "email": "ayesha.sidd@yahoo.com",
+    "phone": "+880 1819-876543",
+    "city": "Dhaka",
+    "total_orders": 5,
+    "total_spent": 16800,
+    "status": "Active",
+    "badge": "Regular",
+    "created_at": "2026-01-15"
+  },
+  {
+    "id": 3,
+    "name": "Mahmud Hassan",
+    "email": "mahmud.hassan@outlook.com",
+    "phone": "+880 1911-223344",
+    "city": "Chittagong",
+    "total_orders": 3,
+    "total_spent": 9200,
+    "status": "Active",
+    "badge": "Regular",
+    "created_at": "2026-03-02"
+  },
+  {
+    "id": 4,
+    "name": "Fatima Nusrat",
+    "email": "fatima.nusrat@gmail.com",
+    "phone": "+880 1678-990011",
+    "city": "Sylhet",
+    "total_orders": 6,
+    "total_spent": 19400,
+    "status": "Active",
+    "badge": "VIP Customer",
+    "created_at": "2025-12-01"
+  },
+  {
+    "id": 5,
+    "name": "Rashid Khan",
+    "email": "rkhan.bd@gmail.com",
+    "phone": "+880 1755-443322",
+    "city": "Rajshahi",
+    "total_orders": 1,
+    "total_spent": 1320,
+    "status": "Inactive",
+    "badge": "New",
+    "created_at": "2026-07-20"
+  },
+  {
+    "id": 6,
+    "name": "Zubair Ahmed",
+    "email": "zubair.ahmed@gmail.com",
+    "phone": "+880 1822-114477",
+    "city": "Dhaka",
+    "total_orders": 12,
+    "total_spent": 48200,
+    "status": "Active",
+    "badge": "Platinum VIP",
+    "created_at": "2025-09-04"
+  }
+]
