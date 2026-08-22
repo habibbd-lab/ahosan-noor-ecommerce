@@ -7,7 +7,7 @@
   <div class="admin-sidebar-brand">
     <a href="{{ route('admin.dashboard') }}" class="admin-brand-logo">
       <i class="fa-solid fa-kaaba text-warning"></i>
-      <span>Al-Bayan</span> <small class="fs-6 text-white-50 font-weight-normal">Admin</small>
+      <span class="custom-brand-name">Ahosan Noor MartStore</span> <small class="text-white-50 font-weight-normal">Admin</small>
     </a>
   </div>
 
